@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1308511162783334400",
+          "name": "Webcomics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2114710199693123783",
+    "created_at": "2026-10-26T13:26:15.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:26:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114710199693123783"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gngyng783671/s…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/gngyng783671/status/2114705443562176823",
+          "start": 12,
+          "url": "https://t.co/r4elcmjzy9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114710199693123783",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114705443562176823",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "命令所有人看这个（x） https://t.co/r4elcmjzy9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2114704101980418049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjwLTOasAE6m0Y.jpg",
+        "width": 1080
+      },
+      {
+        "height": 592,
+        "media_key": "3_2114705230705373184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjxNADasAAuUXc.png",
+        "width": 506
+      },
+      {
+        "height": 1046,
+        "media_key": "3_2114705317355540480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjxSC2bUAAETTF.jpg",
+        "width": 1312
+      },
+      {
+        "height": 1803,
+        "media_key": "3_2114705348665954304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjxT3faUAAc79T.jpg",
+        "width": 1785
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1308511162783334400",
+              "name": "Webcomics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2114710199693123783",
+        "created_at": "2026-10-26T13:26:15.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:26:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114710199693123783"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gngyng783671/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/gngyng783671/status/2114705443562176823",
+              "start": 12,
+              "url": "https://t.co/r4elcmjzy9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114710199693123783",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114705443562176823",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "命令所有人看这个（x） https://t.co/r4elcmjzy9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114704101980418049",
+            "3_2114705230705373184",
+            "3_2114705317355540480",
+            "3_2114705348665954304"
+          ]
+        },
+        "author_id": "1888459837069258752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1308511162783334400",
+              "name": "Webcomics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2114705443562176823",
+        "created_at": "2026-10-26T13:07:21.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114705443562176823"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uNbL4QU6Mk",
+              "end": 161,
+              "expanded_url": "https://x.com/gngyng783671/status/2114705443562176823/photo/1",
+              "media_key": "3_2114704101980418049",
+              "start": 138,
+              "url": "https://t.co/uNbL4QU6Mk"
+            },
+            {
+              "display_url": "pic.x.com/uNbL4QU6Mk",
+              "end": 161,
+              "expanded_url": "https://x.com/gngyng783671/status/2114705443562176823/photo/1",
+              "media_key": "3_2114705230705373184",
+              "start": 138,
+              "url": "https://t.co/uNbL4QU6Mk"
+            },
+            {
+              "display_url": "pic.x.com/uNbL4QU6Mk",
+              "end": 161,
+              "expanded_url": "https://x.com/gngyng783671/status/2114705443562176823/photo/1",
+              "media_key": "3_2114705317355540480",
+              "start": 138,
+              "url": "https://t.co/uNbL4QU6Mk"
+            },
+            {
+              "display_url": "pic.x.com/uNbL4QU6Mk",
+              "end": 161,
+              "expanded_url": "https://x.com/gngyng783671/status/2114705443562176823/photo/1",
+              "media_key": "3_2114705348665954304",
+              "start": 138,
+              "url": "https://t.co/uNbL4QU6Mk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114705443562176823",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114704101980418049"
+          },
+          {
+            "media_key": "3_2114705230705373184"
+          },
+          {
+            "media_key": "3_2114705317355540480"
+          },
+          {
+            "media_key": "3_2114705348665954304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 495,
+          "like_count": 36,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "上一篇流量突然暴漲而多了好多粉絲\n來跟你們說說我之前畫的魔法少女漫畫好了\n\n『魔法少女的小小憂鬱』\n在講「魔法少女被社會視為敗類」主角想改變這一切\n但這裡的魔法少女對他人死亡漠不關心\n在抽煙喝酒毫不避諱\n甚至有些真實身份就是黑道！？\n\n在webtoon可以看到哇\n留言放連結 https://t.co/uNbL4QU6Mk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114710199693123783",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2852,
+          "following_count": 1711,
+          "like_count": 7526,
+          "listed_count": 2,
+          "media_count": 201,
+          "tweet_count": 4076
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-09T05:28:17.000Z",
+        "description": "",
+        "id": "1888459837069258752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114708222770823370",
+        "name": "千奈＝Ｕ＝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888459837069258752/1790941403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105986990911234049/CwEB4YFE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1091,
+          "following_count": 18,
+          "like_count": 157,
+          "listed_count": 6,
+          "media_count": 17,
+          "tweet_count": 65
+        },
+        "url": "",
+        "username": "gngyng783671",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

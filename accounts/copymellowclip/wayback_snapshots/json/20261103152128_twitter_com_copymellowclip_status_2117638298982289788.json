@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111120590103076864"
+      ],
+      "media_source_tweet_id": [
+        "2111120603726205392"
+      ]
+    },
+    "author_id": "876363325998678017",
+    "conversation_id": "2117638298982289788",
+    "created_at": "2026-11-03T15:21:28.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:21:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117638298982289788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2036966352460918784",
+          "start": 3,
+          "username": "aeroayame"
+        },
+        {
+          "end": 26,
+          "id": "1852135214795100164",
+          "start": 17,
+          "username": "ayameeii"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XCSpEVCpy0",
+          "end": 133,
+          "expanded_url": "https://x.com/aeroayame/status/2111120603726205392/photo/1",
+          "media_key": "3_2111120590103076864",
+          "start": 110,
+          "url": "https://t.co/XCSpEVCpy0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117638298982289788",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111120590103076864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111120603726205392",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aeroayame: 前世@ayameeii 不知道为什么被封了。。。求前世互fo回来。。 平时会发点cos 很好说话 不良嗜好的小女孩欢迎来玩（呜我号被封了你们是不是都不认识我了）求求赞助关注\n百鬼绫目单推人 https://t.co/XCSpEVCpy0"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [ayameeii].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "ayameeii",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "ayameeii"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1171,
+        "media_key": "3_2111120590103076864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUw0_dMbYAAsiYG.jpg",
+        "width": 1171
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111120590103076864"
+          ],
+          "media_source_tweet_id": [
+            "2111120603726205392"
+          ]
+        },
+        "author_id": "876363325998678017",
+        "conversation_id": "2117638298982289788",
+        "created_at": "2026-11-03T15:21:28.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:21:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117638298982289788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2036966352460918784",
+              "start": 3,
+              "username": "aeroayame"
+            },
+            {
+              "end": 26,
+              "id": "1852135214795100164",
+              "start": 17,
+              "username": "ayameeii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XCSpEVCpy0",
+              "end": 133,
+              "expanded_url": "https://x.com/aeroayame/status/2111120603726205392/photo/1",
+              "media_key": "3_2111120590103076864",
+              "start": 110,
+              "url": "https://t.co/XCSpEVCpy0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117638298982289788",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111120590103076864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111120603726205392",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aeroayame: 前世@ayameeii 不知道为什么被封了。。。求前世互fo回来。。 平时会发点cos 很好说话 不良嗜好的小女孩欢迎来玩（呜我号被封了你们是不是都不认识我了）求求赞助关注\n百鬼绫目单推人 https://t.co/XCSpEVCpy0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111120590103076864"
+          ]
+        },
+        "author_id": "2036966352460918784",
+        "conversation_id": "2111120603726205392",
+        "created_at": "2026-10-16T15:42:29.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:42:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111120603726205392"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1852135214795100164",
+              "start": 2,
+              "username": "ayameeii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XCSpEVCpy0",
+              "end": 118,
+              "expanded_url": "https://x.com/aeroayame/status/2111120603726205392/photo/1",
+              "media_key": "3_2111120590103076864",
+              "start": 95,
+              "url": "https://t.co/XCSpEVCpy0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111120603726205392",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111120590103076864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1230,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "前世@ayameeii 不知道为什么被封了。。。求前世互fo回来。。 平时会发点cos 很好说话 不良嗜好的小女孩欢迎来玩（呜我号被封了你们是不是都不认识我了）求求赞助关注\n百鬼绫目单推人 https://t.co/XCSpEVCpy0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117638298982289788",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2836,
+          "following_count": 1708,
+          "like_count": 7501,
+          "listed_count": 2,
+          "media_count": 201,
+          "tweet_count": 4080
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-26T00:40:14.000Z",
+        "description": "恋人@Misumii77丨我叫绫绫 被封的大号@ayameeii",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "Misumii77"
+              },
+              {
+                "end": 32,
+                "start": 23,
+                "username": "ayameeii"
+              }
+            ]
+          }
+        },
+        "id": "2036966352460918784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117457236792602645",
+        "name": "in",
+        "pinned_tweet_id": "2111120603726205392",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2036966352460918784/1791663887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036966827264442368/3gFVefeV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246,
+          "following_count": 57,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "aeroayame",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

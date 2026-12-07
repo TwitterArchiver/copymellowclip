@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2122993103011484082",
+    "created_at": "2026-11-18T10:59:20.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:59:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123008147401187363"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1659121034535276548",
+          "start": 0,
+          "username": "yucow404"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123008147401187363",
+    "in_reply_to_user_id": "1659121034535276548",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122993103011484082",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yucow404 鱼喵咋了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1684,
+        "media_key": "3_2122993074758705152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZi9BGbYAAbuhE.jpg",
+        "width": 1260
+      },
+      {
+        "height": 240,
+        "media_key": "16_2122993089371652096",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXZi93ibQAA_yjD.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXZi93ibQAA_yjD.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2122993103011484082",
+        "created_at": "2026-11-18T10:59:20.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123008147401187363"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1659121034535276548",
+              "start": 0,
+              "username": "yucow404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123008147401187363",
+        "in_reply_to_user_id": "1659121034535276548",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122993103011484082",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yucow404 鱼喵咋了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122993074758705152",
+            "16_2122993089371652096"
+          ]
+        },
+        "author_id": "1659121034535276548",
+        "conversation_id": "2122993103011484082",
+        "created_at": "2026-11-18T09:59:33.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122993103011484082"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VMJBS5QFOA",
+              "end": 62,
+              "expanded_url": "https://x.com/yucow404/status/2122993103011484082/photo/1",
+              "media_key": "3_2122993074758705152",
+              "start": 39,
+              "url": "https://t.co/VMJBS5QFOA"
+            },
+            {
+              "display_url": "pic.x.com/VMJBS5QFOA",
+              "end": 62,
+              "expanded_url": "https://x.com/yucow404/status/2122993103011484082/photo/2",
+              "media_key": "16_2122993089371652096",
+              "start": 39,
+              "url": "https://t.co/VMJBS5QFOA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122993103011484082",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122993074758705152"
+          },
+          {
+            "media_key": "16_2122993089371652096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好疼啊，腰好痛，连带着葱腰到右边一条腿都好疼，好难受，脚底走路站立都好疼啊… https://t.co/VMJBS5QFOA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123008147401187363",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2889,
+          "following_count": 1756,
+          "like_count": 7460,
+          "listed_count": 2,
+          "media_count": 202,
+          "tweet_count": 4090
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-18T08:57:49.000Z",
+        "description": "158/40  我的可爱无关性别   🚪50，过门请私信 不线下别问了 看到喜欢的私信会聊天 脑子转的慢 说的话听不懂请谅解",
+        "id": "1659121034535276548",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2122993103011484082",
+        "name": "天降之雨🐟",
+        "pinned_tweet_id": "2093522910954840271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659121034535276548/1787489667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107146257013870592/nGVUOdkL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4823,
+          "following_count": 408,
+          "like_count": 7693,
+          "listed_count": 25,
+          "media_count": 34,
+          "tweet_count": 1653
+        },
+        "url": "",
+        "username": "yucow404",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

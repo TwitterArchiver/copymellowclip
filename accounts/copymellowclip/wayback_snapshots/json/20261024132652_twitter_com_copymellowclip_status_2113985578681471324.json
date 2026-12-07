@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113985570800390144"
+      ]
+    },
+    "author_id": "876363325998678017",
+    "conversation_id": "2113985578681471324",
+    "created_at": "2026-10-24T13:26:52.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T14:26:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113985578681471324"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ipaVc7gb3H",
+          "end": 35,
+          "expanded_url": "https://x.com/copymellowclip/status/2113985578681471324/photo/1",
+          "media_key": "3_2113985570800390144",
+          "start": 12,
+          "url": "https://t.co/ipaVc7gb3H"
+        },
+        {
+          "display_url": "x.com/anheneko/statu…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/anheneko/status/2113898167133712465",
+          "start": 36,
+          "url": "https://t.co/4CfKH45fJ9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113985578681471324",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2113985570800390144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113898167133712465",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "他好像和我很不熟，，， https://t.co/ipaVc7gb3H https://t.co/4CfKH45fJ9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 832,
+        "media_key": "3_2113985570800390144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZirR_b0AA-a0u.jpg",
+        "width": 1232
+      },
+      {
+        "height": 1031,
+        "media_key": "3_2113897412255469568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYSfx0a0AAC2l1.jpg",
+        "width": 1526
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113985570800390144"
+          ]
+        },
+        "author_id": "876363325998678017",
+        "conversation_id": "2113985578681471324",
+        "created_at": "2026-10-24T13:26:52.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T14:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113985578681471324"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ipaVc7gb3H",
+              "end": 35,
+              "expanded_url": "https://x.com/copymellowclip/status/2113985578681471324/photo/1",
+              "media_key": "3_2113985570800390144",
+              "start": 12,
+              "url": "https://t.co/ipaVc7gb3H"
+            },
+            {
+              "display_url": "x.com/anheneko/statu…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/anheneko/status/2113898167133712465",
+              "start": 36,
+              "url": "https://t.co/4CfKH45fJ9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113985578681471324",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113985570800390144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113898167133712465",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "他好像和我很不熟，，， https://t.co/ipaVc7gb3H https://t.co/4CfKH45fJ9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113897412255469568"
+          ]
+        },
+        "author_id": "1568072395331874816",
+        "conversation_id": "2113898167133712465",
+        "created_at": "2026-10-24T07:39:32.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113898167133712465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pG1atcGHn8",
+              "end": 81,
+              "expanded_url": "https://x.com/anheneko/status/2113898167133712465/photo/1",
+              "media_key": "3_2113897412255469568",
+              "start": 58,
+              "url": "https://t.co/pG1atcGHn8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113898167133712465",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113897412255469568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 14656,
+          "like_count": 71,
+          "quote_count": 6,
+          "reply_count": 33,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "把这张图发给GPT，然后附上这句话：\n\n“用你所知道的关于我的所有东西填满这个房间，夸张一点”\n\n很好玩，去试试😋 https://t.co/pG1atcGHn8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113985578681471324",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2852,
+          "following_count": 1708,
+          "like_count": 7517,
+          "listed_count": 2,
+          "media_count": 200,
+          "tweet_count": 4062
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-09T03:02:59.000Z",
+        "description": "me：a new vibe coder\nAIGC菜鸟选手、AI跨境电商从业者\nAI、二次元爱好者喵，英语学习ing",
+        "id": "1568072395331874816",
+        "is_identity_verified": false,
+        "location": "超级无敌宇宙大饭店",
+        "most_recent_tweet_id": "2113984827582218510",
+        "name": "Kurumiko胡桃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1568072395331874816/1790782875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101134563015827456/S-N2Yff6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 303,
+          "like_count": 608,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 719
+        },
+        "url": "",
+        "username": "anheneko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

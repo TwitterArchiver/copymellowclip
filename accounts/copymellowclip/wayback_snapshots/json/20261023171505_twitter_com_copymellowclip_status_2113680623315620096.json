@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113642552536752128"
+      ],
+      "media_source_tweet_id": [
+        "2113642582811275298"
+      ]
+    },
+    "author_id": "876363325998678017",
+    "conversation_id": "2113680623315620096",
+    "created_at": "2026-10-23T17:15:05.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T18:15:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113680623315620096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1253292430792839174",
+          "start": 3,
+          "username": "Suzushirochika"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m2Gn73pSd9",
+          "end": 52,
+          "expanded_url": "https://x.com/Suzushirochika/status/2113642582811275298/photo/1",
+          "media_key": "3_2113642552536752128",
+          "start": 29,
+          "url": "https://t.co/m2Gn73pSd9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113680623315620096",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2113642552536752128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113642582811275298",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Suzushirochika: 幼年期chika https://t.co/m2Gn73pSd9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 864,
+        "media_key": "3_2113642552536752128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUqs_YaYAAdPo_.jpg",
+        "width": 872
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113642552536752128"
+          ],
+          "media_source_tweet_id": [
+            "2113642582811275298"
+          ]
+        },
+        "author_id": "876363325998678017",
+        "conversation_id": "2113680623315620096",
+        "created_at": "2026-10-23T17:15:05.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T18:15:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113680623315620096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1253292430792839174",
+              "start": 3,
+              "username": "Suzushirochika"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m2Gn73pSd9",
+              "end": 52,
+              "expanded_url": "https://x.com/Suzushirochika/status/2113642582811275298/photo/1",
+              "media_key": "3_2113642552536752128",
+              "start": 29,
+              "url": "https://t.co/m2Gn73pSd9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113680623315620096",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113642552536752128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113642582811275298",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Suzushirochika: 幼年期chika https://t.co/m2Gn73pSd9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113642552536752128"
+          ]
+        },
+        "author_id": "1253292430792839174",
+        "conversation_id": "2113642582811275298",
+        "created_at": "2026-10-23T14:43:55.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:43:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113642582811275298"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m2Gn73pSd9",
+              "end": 32,
+              "expanded_url": "https://x.com/Suzushirochika/status/2113642582811275298/photo/1",
+              "media_key": "3_2113642552536752128",
+              "start": 9,
+              "url": "https://t.co/m2Gn73pSd9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113642582811275298",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113642552536752128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 379,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "幼年期chika https://t.co/m2Gn73pSd9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113680623315620096",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2851,
+          "following_count": 1709,
+          "like_count": 7518,
+          "listed_count": 2,
+          "media_count": 199,
+          "tweet_count": 4061
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-23T12:00:18.000Z",
+        "description": "魚魚蒸好了",
+        "id": "1253292430792839174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113673246667386948",
+        "name": "鈴白千夏",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1253292430792839174/1789577276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401174277332992/OMauSlmo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15391,
+          "following_count": 761,
+          "like_count": 94449,
+          "listed_count": 14,
+          "media_count": 942,
+          "tweet_count": 18872
+        },
+        "url": "",
+        "username": "Suzushirochika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

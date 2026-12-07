@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2126143841740931496",
+    "created_at": "2026-11-27T07:01:42.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:01:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126209834743980445"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2030123031490875396",
+          "start": 0,
+          "username": "Haruukawaiiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126209834743980445",
+    "in_reply_to_user_id": "2030123031490875396",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126143841740931496",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Haruukawaiiii 我笑死我了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1404,
+        "media_key": "3_2126143827031531521",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUi7-aoAELuDG.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2126143841740931496",
+        "created_at": "2026-11-27T07:01:42.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:01:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126209834743980445"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2030123031490875396",
+              "start": 0,
+              "username": "Haruukawaiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126209834743980445",
+        "in_reply_to_user_id": "2030123031490875396",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126143841740931496",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Haruukawaiiii 我笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126143827031531521"
+          ]
+        },
+        "author_id": "2030123031490875396",
+        "conversation_id": "2126143841740931496",
+        "created_at": "2026-11-27T02:39:28.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:39:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126143841740931496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1z19TMZpiX",
+              "end": 30,
+              "expanded_url": "https://x.com/Haruukawaiiii/status/2126143841740931496/photo/1",
+              "media_key": "3_2126143827031531521",
+              "start": 7,
+              "url": "https://t.co/1z19TMZpiX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126143841740931496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126143827031531521"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1259,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "other",
+        "text": "这谁能绷住。 https://t.co/1z19TMZpiX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126209834743980445",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2871,
+          "following_count": 1745,
+          "like_count": 7422,
+          "listed_count": 2,
+          "media_count": 202,
+          "tweet_count": 4096
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T03:27:15.000Z",
+        "description": "†升天†\n\n不加任何墙外联系方式",
+        "id": "2030123031490875396",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126186080949108978",
+        "name": "遥",
+        "pinned_tweet_id": "2123725170041094475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030123031490875396/1788701471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089413446882529280/IKbHnV6Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1313,
+          "following_count": 132,
+          "like_count": 2322,
+          "listed_count": 5,
+          "media_count": 68,
+          "tweet_count": 770
+        },
+        "url": "",
+        "username": "Haruukawaiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

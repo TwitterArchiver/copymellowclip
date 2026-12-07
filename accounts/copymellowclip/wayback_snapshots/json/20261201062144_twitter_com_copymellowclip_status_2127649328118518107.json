@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2127371389976064007",
+    "created_at": "2026-12-01T06:21:44.000Z",
+    "display_text_range": [
+      27,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:21:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127649328118518107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1616035120464691201",
+          "start": 0,
+          "username": "vibemutsumi"
+        },
+        {
+          "end": 26,
+          "id": "2112177185721323520",
+          "start": 13,
+          "username": "Eugeneyuheng"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127649328118518107",
+    "in_reply_to_user_id": "1616035120464691201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127601552613671159",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vibemutsumi @Eugeneyuheng 其实也不需要导员允许吧是不是有点太守规矩了（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2127371389976064007",
+        "created_at": "2026-12-01T06:21:44.000Z",
+        "display_text_range": [
+          27,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:21:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127649328118518107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1616035120464691201",
+              "start": 0,
+              "username": "vibemutsumi"
+            },
+            {
+              "end": 26,
+              "id": "2112177185721323520",
+              "start": 13,
+              "username": "Eugeneyuheng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127649328118518107",
+        "in_reply_to_user_id": "1616035120464691201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127601552613671159",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vibemutsumi @Eugeneyuheng 其实也不需要导员允许吧是不是有点太守规矩了（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1616035120464691201",
+        "conversation_id": "2127371389976064007",
+        "created_at": "2026-12-01T03:11:53.000Z",
+        "display_text_range": [
+          14,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127601552613671159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112177185721323520",
+              "start": 0,
+              "username": "Eugeneyuheng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127601552613671159",
+        "in_reply_to_user_id": "2112177185721323520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1800,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127589569877180599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Eugeneyuheng 我现在想出去实习辅导员也不允许啊……除非休学"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127649328118518107",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2864,
+          "following_count": 1740,
+          "like_count": 7416,
+          "listed_count": 2,
+          "media_count": 202,
+          "tweet_count": 4100
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-19T11:29:43.000Z",
+        "description": "大一 人工智能专业\n菜鸡，发一些人类slop\ntg：\nhttps://t.co/A5K3gnv6AJ\n欢迎扩列喵",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/todzheng25",
+                "end": 50,
+                "expanded_url": "https://t.me/todzheng25",
+                "start": 27,
+                "url": "https://t.co/A5K3gnv6AJ"
+              }
+            ]
+          }
+        },
+        "id": "1616035120464691201",
+        "is_identity_verified": false,
+        "location": "2.05 km",
+        "most_recent_tweet_id": "2127616765085745496",
+        "name": "vibe睦头人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1616035120464691201/1788323013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088093035582390272/d1WXK8ju_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2620,
+          "following_count": 1436,
+          "like_count": 16829,
+          "listed_count": 4,
+          "media_count": 312,
+          "tweet_count": 4543
+        },
+        "url": "",
+        "username": "vibemutsumi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T13:42:01.000Z",
+        "description": "",
+        "id": "2112177185721323520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127589569877180599",
+        "name": "Eugene6₆⁷",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120111278685671424/79LZ4KM9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 23,
+          "like_count": 741,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "Eugeneyuheng",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

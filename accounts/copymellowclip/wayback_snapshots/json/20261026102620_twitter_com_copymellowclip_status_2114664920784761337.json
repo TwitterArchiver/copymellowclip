@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2114607780535713901",
+    "created_at": "2026-10-26T10:26:20.000Z",
+    "display_text_range": [
+      14,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:26:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114664920784761337"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1888459837069258752",
+          "start": 0,
+          "username": "gngyng783671"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114664920784761337",
+    "in_reply_to_user_id": "1888459837069258752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114608066218082522",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gngyng783671 好急好急好想继续看（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2114608033087311872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViYzWtbUAAG5Kp.jpg",
+        "width": 2894
+      },
+      {
+        "height": 4093,
+        "media_key": "3_2114608034194583552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViYza1a8AA3BzS.jpg",
+        "width": 2894
+      },
+      {
+        "height": 4093,
+        "media_key": "3_2114608033812852736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViYzZaaMAAGx1l.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2114607780535713901",
+        "created_at": "2026-10-26T10:26:20.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:26:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114664920784761337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1888459837069258752",
+              "start": 0,
+              "username": "gngyng783671"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114664920784761337",
+        "in_reply_to_user_id": "1888459837069258752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114608066218082522",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gngyng783671 好急好急好想继续看（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114608033087311872",
+            "3_2114608034194583552",
+            "3_2114608033812852736"
+          ]
+        },
+        "author_id": "1888459837069258752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2114607780535713901",
+        "created_at": "2026-10-26T06:40:25.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T07:40:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114608066218082522"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "圖文"
+            },
+            {
+              "end": 43,
+              "start": 40,
+              "tag": "女同"
+            },
+            {
+              "end": 49,
+              "start": 44,
+              "tag": "魔法少女"
+            },
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "漫畫"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "情侶"
+            },
+            {
+              "end": 61,
+              "start": 58,
+              "tag": "原創"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jbUpIU3UNf",
+              "end": 85,
+              "expanded_url": "https://x.com/gngyng783671/status/2114608066218082522/photo/1",
+              "media_key": "3_2114608033087311872",
+              "start": 62,
+              "url": "https://t.co/jbUpIU3UNf"
+            },
+            {
+              "display_url": "pic.x.com/jbUpIU3UNf",
+              "end": 85,
+              "expanded_url": "https://x.com/gngyng783671/status/2114608066218082522/photo/1",
+              "media_key": "3_2114608034194583552",
+              "start": 62,
+              "url": "https://t.co/jbUpIU3UNf"
+            },
+            {
+              "display_url": "pic.x.com/jbUpIU3UNf",
+              "end": 85,
+              "expanded_url": "https://x.com/gngyng783671/status/2114608066218082522/photo/1",
+              "media_key": "3_2114608033812852736",
+              "start": 62,
+              "url": "https://t.co/jbUpIU3UNf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114608066218082522",
+        "in_reply_to_user_id": "1888459837069258752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114608033087311872"
+          },
+          {
+            "media_key": "3_2114608034194583552"
+          },
+          {
+            "media_key": "3_2114608033812852736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 5095,
+          "like_count": 311,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114607780535713901",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "1-2 魔法少女ＸGL \n「明明是戀人， 卻不知道對方真正是誰」  \n\n#圖文 #女同 #魔法少女 #漫畫 #情侶 #原創 https://t.co/jbUpIU3UNf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114664920784761337",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2853,
+          "following_count": 1711,
+          "like_count": 7523,
+          "listed_count": 2,
+          "media_count": 200,
+          "tweet_count": 4073
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-09T05:28:17.000Z",
+        "description": "",
+        "id": "1888459837069258752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114653639755358280",
+        "name": "千奈＝Ｕ＝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888459837069258752/1790941403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105986990911234049/CwEB4YFE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 543,
+          "following_count": 18,
+          "like_count": 131,
+          "listed_count": 6,
+          "media_count": 16,
+          "tweet_count": 58
+        },
+        "url": "",
+        "username": "gngyng783671",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

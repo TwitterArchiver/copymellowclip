@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2121502285566263580",
+    "created_at": "2026-11-14T14:39:57.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T15:39:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121614115580047626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1890689760899084288",
+          "start": 0,
+          "username": "zoselicy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121614115580047626",
+    "in_reply_to_user_id": "1890689760899084288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121502285566263580",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zoselicy 拿模拟恐怖见证的都来了好歹找点现实事例吧又不难找"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 88446,
+        "height": 1252,
+        "media_key": "13_2121502211146690560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121502211146690560/img/uRCw8ViU8KJSLRD0.jpg",
+        "public_metrics": {
+          "view_count": 61123
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121502211146690560/vid/avc1/320x556/qvbhS3M3kyao3XNu.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121502211146690560/vid/avc1/480x834/pXJ_l-ADqoiageKw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121502211146690560/vid/avc1/720x1252/hrBRP0I_JJF7fk6B.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121502211146690560/pl/xW1s2cw6kEPwR0mM.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2121502285566263580",
+        "created_at": "2026-11-14T14:39:57.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:39:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121614115580047626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1890689760899084288",
+              "start": 0,
+              "username": "zoselicy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121614115580047626",
+        "in_reply_to_user_id": "1890689760899084288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121502285566263580",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zoselicy 拿模拟恐怖见证的都来了好歹找点现实事例吧又不难找"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121502211146690560"
+          ]
+        },
+        "author_id": "1890689760899084288",
+        "conversation_id": "2121502285566263580",
+        "created_at": "2026-11-14T07:15:35.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:15:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121502285566263580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oYL9Hx3a6v",
+              "end": 44,
+              "expanded_url": "https://x.com/zoselicy/status/2121502285566263580/video/1",
+              "media_key": "13_2121502211146690560",
+              "start": 21,
+              "url": "https://t.co/oYL9Hx3a6v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121502285566263580",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121502211146690560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 112068,
+          "like_count": 256,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "对付罪犯就该严惩，国家做得好🌹🌹👍🏻👍🏻 https://t.co/oYL9Hx3a6v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121614115580047626",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2889,
+          "following_count": 1754,
+          "like_count": 7465,
+          "listed_count": 2,
+          "media_count": 202,
+          "tweet_count": 4088
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-15T09:09:24.000Z",
+        "description": "05年咸鱼梦想家探险 X\n立志成为中文区第二顶流\n挣开枷锁，不被定义",
+        "id": "1890689760899084288",
+        "is_identity_verified": true,
+        "location": "Asgard",
+        "most_recent_tweet_id": "2121610221714108889",
+        "name": "夜雨",
+        "pinned_tweet_id": "2105346829026295829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1890689760899084288/1790243480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107898519814287360/mWHW6opi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3596,
+          "following_count": 3488,
+          "like_count": 711,
+          "listed_count": 1,
+          "media_count": 459,
+          "tweet_count": 2173
+        },
+        "url": "",
+        "username": "zoselicy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

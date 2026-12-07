@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2114291049552339153",
+    "created_at": "2026-10-25T16:19:52.000Z",
+    "display_text_range": [
+      26,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:19:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114391501988036628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2030123031490875396",
+          "start": 0,
+          "username": "Haruukawaiiii"
+        },
+        {
+          "end": 25,
+          "id": "1761768162469593088",
+          "start": 15,
+          "username": "koning321"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114391501988036628",
+    "in_reply_to_user_id": "2030123031490875396",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114291049552339153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Haruukawaiiii @koning321 妈妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2114291049552339153",
+        "created_at": "2026-10-25T16:19:52.000Z",
+        "display_text_range": [
+          26,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:19:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114391501988036628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2030123031490875396",
+              "start": 0,
+              "username": "Haruukawaiiii"
+            },
+            {
+              "end": 25,
+              "id": "1761768162469593088",
+              "start": 15,
+              "username": "koning321"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114391501988036628",
+        "in_reply_to_user_id": "2030123031490875396",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114291049552339153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Haruukawaiiii @koning321 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030123031490875396",
+        "conversation_id": "2114291049552339153",
+        "created_at": "2026-10-25T09:40:42.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T10:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114291049552339153"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114291049552339153",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1254,
+          "like_count": 44,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "好喜欢扔子，平胸在拥抱的时候能感受到对方的心跳。中等大小的扔子微微凸起的弧度恰到好处，穿什么衣服都能撑起来，完全是艺术品。大大的扔子一看就很柔软有种让人想叫妈妈的冲动，饱满到快要溢出的感觉更是色的不行，拥抱的时候比起妈妈的呼吸更先凑上来的是柔软的扔子。我爱扔子。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114391501988036628",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2853,
+          "following_count": 1709,
+          "like_count": 7518,
+          "listed_count": 2,
+          "media_count": 200,
+          "tweet_count": 4067
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T03:27:15.000Z",
+        "description": "†升天†\n\n不加任何墙外联系方式\n有一个很爱很爱的老婆耶耶耶",
+        "id": "2030123031490875396",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114293031486775392",
+        "name": "遥",
+        "pinned_tweet_id": "2045065282570592611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030123031490875396/1788701471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089413446882529280/IKbHnV6Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1292,
+          "following_count": 128,
+          "like_count": 1977,
+          "listed_count": 6,
+          "media_count": 51,
+          "tweet_count": 567
+        },
+        "url": "",
+        "username": "Haruukawaiiii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-25T15:00:57.000Z",
+        "description": "07年/性别沃尔玛塑料袋/喜欢画画/跑步/二次元浓度极高/喜欢可爱温柔的人/清水（虽然我实际上很色）/性格温良，希望能和人轻松地相处！欢迎互fo！真的很欢迎大家找我聊天！（此人极其渴望被关注被认同）",
+        "id": "1761768162469593088",
+        "is_identity_verified": false,
+        "location": "罗德兰 传火祭祀场",
+        "most_recent_tweet_id": "2114316394858975536",
+        "name": "Ayanami",
+        "pinned_tweet_id": "2030980210435506589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1761768162469593088/1761324735",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011488744118108163/dBgQvDGZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 200,
+          "like_count": 2952,
+          "listed_count": 2,
+          "media_count": 470,
+          "tweet_count": 1845
+        },
+        "url": "",
+        "username": "koning321",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

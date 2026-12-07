@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2116089571754852404",
+    "created_at": "2026-10-30T08:47:23.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T09:47:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116089571754852404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2064742493271576576",
+          "start": 3,
+          "username": "mizukiFuyugumom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116089571754852404",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115912508267765993",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mizukiFuyugumom: 我是mizuki大家可以叫我小k\n我很高兴大家对我有兴趣，喜欢我想来找我交朋友都很欢迎\n我很喜欢搞oc，我最近在搞一个人造人系列欢迎和我一起玩呀\n我有比较严重的语言障碍但是希望我们的沟通可以顺利呀\n\n祝我们有愉快的交流体验！\n\np1是自…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2770,
+        "media_key": "3_2115912487195508737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV07Mk8aAAEKFl_.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2115912495156371456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV07NCmbIAAYI9-.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115912502374731776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV07NdfakAAWdzW.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2116089571754852404",
+        "created_at": "2026-10-30T08:47:23.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T09:47:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116089571754852404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2064742493271576576",
+              "start": 3,
+              "username": "mizukiFuyugumom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116089571754852404",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115912508267765993",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mizukiFuyugumom: 我是mizuki大家可以叫我小k\n我很高兴大家对我有兴趣，喜欢我想来找我交朋友都很欢迎\n我很喜欢搞oc，我最近在搞一个人造人系列欢迎和我一起玩呀\n我有比较严重的语言障碍但是希望我们的沟通可以顺利呀\n\n祝我们有愉快的交流体验！\n\np1是自…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115912487195508737",
+            "3_2115912495156371456",
+            "3_2115912502374731776"
+          ]
+        },
+        "author_id": "2064742493271576576",
+        "conversation_id": "2115912508267765993",
+        "created_at": "2026-10-29T21:03:48.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T22:03:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115912508267765993"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5tL8IFdcVH",
+              "end": 166,
+              "expanded_url": "https://x.com/mizukiFuyugumom/status/2115912508267765993/photo/1",
+              "media_key": "3_2115912487195508737",
+              "start": 143,
+              "url": "https://t.co/5tL8IFdcVH"
+            },
+            {
+              "display_url": "pic.x.com/5tL8IFdcVH",
+              "end": 166,
+              "expanded_url": "https://x.com/mizukiFuyugumom/status/2115912508267765993/photo/1",
+              "media_key": "3_2115912495156371456",
+              "start": 143,
+              "url": "https://t.co/5tL8IFdcVH"
+            },
+            {
+              "display_url": "pic.x.com/5tL8IFdcVH",
+              "end": 166,
+              "expanded_url": "https://x.com/mizukiFuyugumom/status/2115912508267765993/photo/1",
+              "media_key": "3_2115912502374731776",
+              "start": 143,
+              "url": "https://t.co/5tL8IFdcVH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115912508267765993",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115912487195508737"
+          },
+          {
+            "media_key": "3_2115912495156371456"
+          },
+          {
+            "media_key": "3_2115912502374731776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我是mizuki大家可以叫我小k\n我很高兴大家对我有兴趣，喜欢我想来找我交朋友都很欢迎\n我很喜欢搞oc，我最近在搞一个人造人系列欢迎和我一起玩呀\n我有比较严重的语言障碍但是希望我们的沟通可以顺利呀\n\n祝我们有愉快的交流体验！\n\np1是自介以及业务栏\np2是我画的自设\n赞赏码放在最后啦 https://t.co/5tL8IFdcVH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116089571754852404",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2846,
+          "following_count": 1709,
+          "like_count": 7511,
+          "listed_count": 2,
+          "media_count": 201,
+          "tweet_count": 4076
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T16:13:53.000Z",
+        "description": "LGBTQ+‖迷思‖语言障碍且匮乏之人‖骑士之誓‖恋爱中‖⚢ ‖恋人 myself‖she丨it丨🏳️‍⚧️ ‖泛性恋‖语言障碍‖漂泊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fuyugumomizuki",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fuyugumomizuki",
+                "start": 0,
+                "url": "https://t.co/9MNyN3xpvz"
+              }
+            ]
+          }
+        },
+        "id": "2064742493271576576",
+        "is_identity_verified": false,
+        "location": "翌日",
+        "most_recent_tweet_id": "2116060043011592291",
+        "name": "ºₒmizuki˖Ი𐑼ֶָ֢݁ ☁︎",
+        "pinned_tweet_id": "2115912508267765993",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064742493271576576/1781108241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072416771160887296/j76URQhY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 10,
+          "like_count": 537,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 302
+        },
+        "url": "https://t.co/9MNyN3xpvz",
+        "username": "mizukiFuyugumom",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "876363325998678017",
+    "conversation_id": "2109475686754988357",
+    "created_at": "2026-10-12T02:46:10.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:46:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109475686754988357"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sh0p_ass1stant…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/sh0p_ass1stant/status/2109474503814447296",
+          "start": 9,
+          "url": "https://t.co/oak4JCes5Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109475686754988357",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109474503814447296",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "害得我又看一遍😡 https://t.co/oak4JCes5Z"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "876363325998678017",
+        "conversation_id": "2109475686754988357",
+        "created_at": "2026-10-12T02:46:10.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109475686754988357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sh0p_ass1stant…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/sh0p_ass1stant/status/2109474503814447296",
+              "start": 9,
+              "url": "https://t.co/oak4JCes5Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109475686754988357",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109474503814447296",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "害得我又看一遍😡 https://t.co/oak4JCes5Z"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1486975640628723718",
+        "conversation_id": "2109474503814447296",
+        "created_at": "2026-10-12T02:41:28.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:41:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109474503814447296"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tomandjerryvid…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/tomandjerryvid_/status/2108884390403326141",
+              "start": 13,
+              "url": "https://t.co/oKUwD7MLYT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109474503814447296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108884390403326141",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "主页刷到了狗都得看完再走 https://t.co/oKUwD7MLYT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2017-06-18T08:57:53.000Z",
+        "description": "ID是copy，也可以随意起称呼｜私信回复时间随缘（）请不要问年龄/位置等现实信息！",
+        "id": "876363325998678017",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109475686754988357",
+        "name": "コピー",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/876363325998678017/1767506714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2871,
+          "following_count": 1716,
+          "like_count": 7534,
+          "listed_count": 2,
+          "media_count": 199,
+          "tweet_count": 4039
+        },
+        "url": "",
+        "username": "copymellowclip",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-28T08:13:24.000Z",
+        "description": "希望和很多人成为朋友，欢迎互fo!😘分身@Sh0p_asslstant",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "Sh0p_asslstant"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/keai87621",
+                "end": 23,
+                "expanded_url": "https://ngl.link/keai87621",
+                "start": 0,
+                "url": "https://t.co/Ci4TMetGKe"
+              }
+            ]
+          }
+        },
+        "id": "1486975640628723718",
+        "is_identity_verified": false,
+        "location": "我的小棺材",
+        "most_recent_tweet_id": "2109474503814447296",
+        "name": "店员🍵",
+        "pinned_tweet_id": "2076999311133708755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1486975640628723718/1777708739",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108806978910986240/UtV0gTaG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 539,
+          "like_count": 14741,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2958
+        },
+        "url": "https://t.co/Ci4TMetGKe",
+        "username": "sh0p_ass1stant",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
